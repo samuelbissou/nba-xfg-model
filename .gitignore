@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data (downloaded by script)
+data/*.csv
+data/*.parquet
+
+# Mac / editor clutter
+.DS_Store
+.vscode/
